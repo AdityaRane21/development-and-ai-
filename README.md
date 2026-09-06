@@ -1,2 +1,2 @@
 # development
-development related concepts 
+development and ai related concepts 
