@@ -1,4 +1,4 @@
-
+# using local ollama model 
 from openai import OpenAI
 
 client = OpenAI(
