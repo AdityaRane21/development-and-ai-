@@ -10,20 +10,20 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
     allow_credentials=True, #allow cookies,
-    allow_headers=["*"], #Authorization allow
-    allow_methods=["*"]
+    allow_headers=["*"], #Authorization is allowed
+    allow_methods=["*"] # GET POST PUT DELETE 
 )
 
 """
 HTTP Method:
 1. GET -> to just show or display any message on the website or the page
-or on the applicatioon.
+or on the application.
 """
 
 
 @app.get('/') #Endpoint -> where on the URL the below message must be displayed.
 def greet():
-    return {"Hello and Welcome to Sheryians AI School"}
+    return {"Hello and Welcome to Aditya's FastAPI Project"}
 
 
 @app.get('/hello')
@@ -142,7 +142,7 @@ end = start + limit
 """
 @app.get("/paginate")
 def paginate_student(
-    page:int = Query(1, ge=1, description="Which page you want (start from 1)"), 
+    page:int = Query(1, ge=1, description="Which page you want (start from 1)"), # by default page=1, ge=1 means greater than or equal to 1, le=100 means less than or equal to 100
     limit:int = Query(2, ge=1, le=100 , description= "How many students on one page (1 to 100)")
     ):
     data = load_data()
