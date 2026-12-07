@@ -16,6 +16,7 @@ def get_city_weather(city):
     return response.text
 
 def get_user_city():
+    """Returns the city where the user lives. Use this when the user says 'my city', 'my Home', 'where I live' or 'my location' without naming the city."""
     return "Bangalore"
 
 
