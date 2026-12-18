@@ -1,5 +1,6 @@
 import json
 import os
+from pathlib import Path
 
 import numpy
 from openai import OpenAI
@@ -17,8 +18,9 @@ client = OpenAI(
 )
 
 EMBED_MODEL       = os.getenv("EMBED_MODEL")
-KB_FOLDER         = os.getenv("KB_FOLDER")
-VECTOR_STORE_FILE = os.getenv("VECTOR_STORE_FILE")
+PROJECT_ROOT      = Path(__file__).resolve().parents[3]
+KB_FOLDER         = PROJECT_ROOT / os.getenv("KB_FOLDER")
+VECTOR_STORE_FILE = PROJECT_ROOT / os.getenv("VECTOR_STORE_FILE")
 
 
 #Get the embedding of a text from Embedding model
