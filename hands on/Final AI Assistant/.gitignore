@@ -7,6 +7,10 @@ venv/
 
 # Generated files
 knowledge_base/vector_store.json
+chromadbStorage/
+chat_history/
+long_term_memory.db
+*.bak
 
 # Python cache and tooling
 __pycache__/
