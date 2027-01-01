@@ -9,7 +9,9 @@ from fastmcp.client.transports import StdioTransport
 
 from Utilities.utilities import log
 
-SERVER_FILE = str(Path("mcp_servers/utilityServer.py").resolve())
+SERVER_FILE = str(
+    Path(__file__).resolve().parent / "Code Snippets" / "mcp_servers" / "utilityServer.py"
+)
 
 TOOLS = []        # the MCP tools, in the format our model reads
 NAMES = set()     # the names of those tools, for the router
